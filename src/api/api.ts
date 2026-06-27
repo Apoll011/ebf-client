@@ -92,7 +92,7 @@ export class StudentManagementApi {
     private readonly TOKEN_EXPIRES_STORAGE_KEY = 'sms_token_expires';
 
     constructor(
-        baseUrl: string = 'https://ebf-api.onrender.com/',
+        baseUrl: string = 'http://localhost:8000',
         defaultHeaders: HeadersInit = {
             'Content-Type': 'application/json',
         },
