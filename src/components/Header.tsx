@@ -11,7 +11,7 @@ const Header: React.FC<HeaderProps> = () => {
     const navigate = useNavigate();
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
-    const userMenuRef = useRef(null);
+    const userMenuRef = useRef<HTMLDivElement>(null);
     const { user, logout } = useAuth();
 
     const currentPath = useLocation().pathname;
