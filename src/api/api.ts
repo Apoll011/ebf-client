@@ -365,13 +365,13 @@ export class StudentManagementApi {
         }
 
         const url = `${this.baseUrl}${endpoint}`;
-        const headers: HeadersInit = {
+        const headers = new Headers({
             ...this.defaultHeaders,
             ...fetchOptions.headers,
-        };
+        });
 
         if (!skipAuth && this.authToken) {
-            headers['Authorization'] = `Bearer ${this.authToken}`;
+            headers.set('Authorization', `Bearer ${this.authToken}`);
         }
 
         const config: RequestInit = {
